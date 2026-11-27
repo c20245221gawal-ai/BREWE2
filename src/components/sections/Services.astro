@@ -1,0 +1,60 @@
+---
+const services = [
+  {
+    title: "Coffee Brewing",
+    description: "Careful technique brings out the character in every cup, from first bloom to final pour.",
+    skills: ["Espresso preparation", "French press brewing", "Drip coffee brewing", "Coffee extraction"],
+  },
+  {
+    title: "Barista Skills",
+    description: "Confident, consistent bar work with a little room for beautiful details.",
+    skills: ["Latte art", "Milk frothing", "Espresso machine operation", "Coffee presentation"],
+  },
+  {
+    title: "Beverage Creation",
+    description: "Balanced drinks made to welcome familiar favourites and fresh ideas alike.",
+    skills: ["Iced coffee making", "Signature coffee creation", "Flavor mixing", "Beverage customization"],
+  },
+  {
+    title: "Menu Development",
+    description: "A considered menu that makes choosing a treat feel simple and inviting.",
+    skills: ["Menu planning", "Product selection", "Beverage pricing", "Menu presentation"],
+  },
+  {
+    title: "Coffee Shop Branding",
+    description: "A coherent visual identity that carries the coffee experience beyond the cup.",
+    skills: ["Logo design", "Menu design", "Product photography", "Packaging design"],
+  },
+  {
+    title: "Customer Experience",
+    description: "Warm, attentive service that makes people feel at home from hello to goodbye.",
+    skills: ["Customer assistance", "Order management", "Communication skills", "Team collaboration"],
+  },
+];
+---
+
+<section class="services section-padding" id="services" aria-labelledby="services-title">
+  <div class="section-heading reveal">
+    <div>
+      <p class="eyebrow">WHAT WE BRING TO THE TABLE</p>
+      <h2 id="services-title">Our Skills <span>&amp; Services</span></h2>
+    </div>
+    <p>From the first extraction to the final details of the guest experience, these are the crafts we care about.</p>
+  </div>
+
+  <div class="services-grid">
+    {services.map((service, index) => (
+      <article class="service-card reveal">
+        <div class="service-card-top">
+          <span class="service-number">{String(index + 1).padStart(2, "0")}</span>
+          <span class="service-mark" aria-hidden="true">↗</span>
+        </div>
+        <h3>{service.title}</h3>
+        <p class="service-description">{service.description}</p>
+        <ul class="service-skills">
+          {service.skills.map((skill) => <li>{skill}</li>)}
+        </ul>
+      </article>
+    ))}
+  </div>
+</section>

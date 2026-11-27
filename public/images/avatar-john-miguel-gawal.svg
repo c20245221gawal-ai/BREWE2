@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-labelledby="title description">
+  <title id="title">John Miguel Gawal avatar</title>
+  <desc id="description">Stylized monochrome avatar illustration</desc>
+  <rect width="600" height="700" fill="#171717"/>
+  <circle cx="300" cy="268" r="142" fill="#d5d5d5"/>
+  <path d="M158 246c12-112 66-168 142-168 82 0 142 58 142 168-31-37-78-61-142-61-63 0-111 24-142 61z" fill="#262626"/>
+  <path d="M201 250c18-54 54-84 99-84s81 30 99 84c-20-18-52-28-99-28s-79 10-99 28z" fill="#555555"/>
+  <ellipse cx="300" cy="328" rx="108" ry="122" fill="#ededed"/>
+  <ellipse cx="255" cy="318" rx="11" ry="8" fill="#3a3a3a"/>
+  <ellipse cx="345" cy="318" rx="11" ry="8" fill="#3a3a3a"/>
+  <path d="M259 377c24 18 58 18 82 0" fill="none" stroke="#777777" stroke-width="8" stroke-linecap="round"/>
+  <path d="M154 700c8-166 55-250 146-250s138 84 146 250z" fill="#090909"/>
+  <path d="M226 488l74 74 74-74" fill="none" stroke="#cfcfcf" stroke-width="18"/>
+  <path d="M300 562v138" stroke="#cfcfcf" stroke-width="14"/>
+  <circle cx="300" cy="274" r="238" fill="none" stroke="#777777" stroke-width="3" opacity=".45"/>
+  <text x="300" y="650" fill="#a1a1a1" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" letter-spacing="12">JMG</text>
+</svg>

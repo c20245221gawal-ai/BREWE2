@@ -1,0 +1,87 @@
+
+---
+const products = [
+  {
+    name: "Classic Espresso",
+    category: "ESPRESSO",
+    description: "A bold, balanced little cup with a smooth finish.",
+    price: "₱120",
+    image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85",
+    alt: "Freshly prepared espresso in a ceramic cup",
+  },
+  {
+    name: "Iced Latte",
+    category: "ICED COFFEE",
+    description: "Chilled espresso softened with cool, creamy milk.",
+    price: "₱150",
+    image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+    alt: "Iced coffee with milk in a clear glass",
+  },
+  {
+    name: "Cappuccino",
+    category: "ESPRESSO",
+    description: "Espresso, steamed milk, and a soft cap of foam.",
+    price: "₱140",
+    image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85",
+    alt: "Cappuccino topped with carefully poured latte art",
+  },
+  {
+    name: "Caramel Macchiato",
+    category: "SIGNATURE",
+    description: "A mellow espresso favourite with a caramel finish.",
+    price: "₱160",
+    image: "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=900&q=85",
+    alt: "Layered coffee drink served in a glass",
+  },
+  {
+    name: "Iced Mocha",
+    category: "ICED COFFEE",
+    description: "Cool espresso and chocolate in one lovely pause.",
+    price: "₱155",
+    image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85",
+    alt: "Iced mocha coffee served over ice",
+  },
+  {
+    name: "Chocolate Croissant",
+    category: "BAKED FAVOURITE",
+    description: "A flaky, buttery pastry with a generous chocolate heart.",
+    price: "₱95",
+    image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85",
+    alt: "Freshly baked croissant on a plate",
+  },
+];
+---
+
+<section class="menu section-padding" id="menu" aria-labelledby="menu-title">
+  <div class="section-heading reveal">
+    <div>
+      <p class="eyebrow">A FEW HOUSE FAVOURITES</p>
+      <h2 id="menu-title">Made With Love.<br /><span>Served With Passion.</span></h2>
+    </div>
+    <p>Something comforting, something refreshing, and always something made with care.</p>
+  </div>
+
+  <div class="product-grid">
+    {products.map((product, index) => (
+      <article class="product-card reveal">
+        <div class="product-image">
+          <img
+            src={product.image}
+            alt={product.alt}
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="product-category">{product.category}</span>
+          <span class="product-number">{String(index + 1).padStart(2, "0")}</span>
+        </div>
+        <div class="product-info">
+          <div>
+            <h3>{product.name}</h3>
+            <p>{product.description}</p>
+          </div>
+          <strong>{product.price}</strong>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
