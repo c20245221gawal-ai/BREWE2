@@ -21,6 +21,14 @@ const { title = "BREWÉ | Crafted to Perfection" } = Astro.props;
       content="BREWÉ — Crafted to Perfection. A shared passion for carefully made coffee, thoughtful service, and better everyday moments."
     />
     <meta name="theme-color" content="#080808" />
+    <script is:inline>
+      const savedTheme = localStorage.getItem("brewe-theme");
+      const preferredTheme = savedTheme === "light" || savedTheme === "dark"
+        ? savedTheme
+        : "dark";
+      document.documentElement.dataset.theme = preferredTheme;
+      document.documentElement.style.colorScheme = preferredTheme;
+    </script>
     <title>{title}</title>
   </head>
 

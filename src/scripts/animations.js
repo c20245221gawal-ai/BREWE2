@@ -1,5 +1,33 @@
 const revealElements = document.querySelectorAll(".reveal");
 
+const themeToggle = document.querySelector("[data-theme-toggle]");
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+const updateThemeControls = (theme) => {
+  if (!(themeToggle instanceof HTMLButtonElement)) return;
+
+  const isLight = theme === "light";
+  themeToggle.setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
+  themeToggle.setAttribute("title", isLight ? "Switch to dark mode" : "Switch to light mode");
+  themeToggle.setAttribute("aria-pressed", String(isLight));
+
+  if (themeMeta instanceof HTMLMetaElement) {
+    themeMeta.setAttribute("content", isLight ? "#f3f1ec" : "#080808");
+  }
+};
+
+updateThemeControls(document.documentElement.dataset.theme === "light" ? "light" : "dark");
+
+themeToggle?.addEventListener("click", () => {
+  const currentTheme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+  const nextTheme = currentTheme === "light" ? "dark" : "light";
+
+  document.documentElement.dataset.theme = nextTheme;
+  document.documentElement.style.colorScheme = nextTheme;
+  localStorage.setItem("brewe-theme", nextTheme);
+  updateThemeControls(nextTheme);
+});
+
 if ("IntersectionObserver" in window) {
   document.documentElement.classList.add("js-motion");
 
